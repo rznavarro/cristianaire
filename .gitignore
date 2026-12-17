@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.DS_Store
+*.log
+.env
+.env.*
+# Skills de terceros (se reinstalan con `npx skills experimental_install` / skills-lock.json)
+.claude/skills/
+.agents/
+agent/
