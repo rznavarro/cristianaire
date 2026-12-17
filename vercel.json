@@ -1,0 +1,6 @@
+{
+  "framework": null,
+  "installCommand": "cd b-site && npm ci",
+  "buildCommand": "cd b-site && npm run build",
+  "outputDirectory": "b-site/dist"
+}
